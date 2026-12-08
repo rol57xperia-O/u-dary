@@ -1,0 +1,51 @@
+
+:root {
+  --c-canvas: #f7f0ef;
+  --c-surface: #fff9f8;
+  --c-ink: #31242b;
+  --c-ink-soft: #625158;
+  --c-accent: #763d51;
+  --c-accent-deep: #693148;
+  --c-accent-ink: #fff8f8;
+  --r: 12px;
+}
+.s-bar { padding-inline: max(var(--gut), calc((100% - var(--wrap))/2 + var(--gut))); }
+.s-bar__brand i { border-radius: 50%; width: .43em; height: .43em; transform: none; flex: none; }
+.s-bar__brand { font-weight: 700; }
+.s-eyebrow { text-transform: none; letter-spacing: 0; font-size: .94rem; }
+.s-hero { padding-block: clamp(24px, 4vw, 58px); gap: clamp(22px, 4.5vw, 66px); }
+.s-hero h1 { font-size: clamp(2.15rem, 4.5vw, 4rem); text-wrap: balance; hyphens: none; }
+.s-hero__img img { height: min(460px, 66vh); aspect-ratio: auto; object-position: center 49%; }
+.s-lead { max-width: 32ch; }
+.dg-rating { display: inline-block; margin-top: 16px; color: var(--c-accent-deep); text-underline-offset: .22em; font-size: .91rem; }
+.s-actions { margin-top: 21px; gap: 12px 20px; }
+.s-section { scroll-margin-top: 60px; padding-top: clamp(46px, 6vw, 88px); }
+.s-photos { padding: 0; }
+.s-photos img { aspect-ratio: 1 / 1; }
+.s-board { max-width: 42rem; }
+.s-reviews li { border-top: 1px solid var(--hair); }
+.s-contacts { grid-template-columns: minmax(0,1.08fr) minmax(0,1fr); gap: 18px 34px; }
+.s-contacts__actions { grid-column: 1; align-self: start; }
+.dg-entry { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
+.dg-entry img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+.dg-entry figcaption { margin-top: 7px; color: var(--c-ink-soft); font-size: .85rem; }
+@media (max-width: 860px) {
+  .s-hero { grid-template-columns: minmax(0,1fr) minmax(0,.84fr); gap: 20px; }
+}
+@media (max-width: 640px) {
+  .s-hero { grid-template-columns: minmax(0,1fr); padding-block: 20px 10px; gap: 20px; }
+  .s-hero h1 { font-size: clamp(1.95rem, 8.6vw, 3rem); max-width: 14ch; text-wrap: initial; line-height: 1.05; }
+  .s-hero__img img { height: clamp(235px, 69vw, 340px); }
+  .s-lead { margin-top: 10px; font-size: .98rem; line-height: 1.42; }
+  .dg-rating { margin-top: 10px; }
+  .s-actions { margin-top: 13px; }
+  .s-contacts { grid-template-columns: 1fr; }
+  .dg-entry { grid-column: 1; grid-row: auto; }
+}
+@media (max-width: 560px) {
+  .s-photos figure:first-child img { aspect-ratio: 16 / 11; }
+}
+@media (max-width: 365px) {
+  .s-bar .s-btn--sm { font-size: .74rem; padding-inline: .5em; }
+  .s-bar__brand { font-size: .86rem; }
+}
