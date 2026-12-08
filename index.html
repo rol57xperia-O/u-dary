@@ -35,6 +35,17 @@
     .dg-price-row .s-board__price { white-space: nowrap; color: var(--c-accent-deep); justify-self: end; }
     @media (max-width: 720px) { .dg-price-board { grid-template-columns: minmax(0, 1fr); } .dg-price-row { gap: 8px; } }
   </style>
+  <style>
+    .dg-team { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(18px, 3vw, 36px) clamp(10px, 2vw, 24px); }
+    .dg-member { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+    .dg-member__photo { display: block; width: 100%; aspect-ratio: 1 / 1; height: auto; object-fit: cover; object-position: center 32%; border-radius: var(--r); background: #e9d8df; }
+    .dg-member__initials { display: grid; place-items: center; color: var(--c-accent-deep); font: 700 clamp(1.7rem, 3vw, 3rem)/1 var(--f-display); }
+    .dg-member h3 { margin-top: 12px; font-size: clamp(1rem, 1.65vw, 1.25rem); overflow-wrap: anywhere; text-wrap: initial; }
+    .dg-member p { margin: 6px 0 12px; color: var(--c-ink-soft); font-size: .86rem; line-height: 1.3; }
+    .dg-member__booking { margin-top: auto; min-height: 44px; padding-inline: .85em; font-size: .84rem; }
+    @media (max-width: 960px) { .dg-team { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 640px) { .dg-team { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
 </head>
 <body class="s-lite" id="top">
 <header class="s-bar" data-s-bar>
@@ -135,6 +146,22 @@
 
 
 
+
+  <section class="s-section" id="team" aria-labelledby="team-title">
+    <header class="s-section__head"><h2 id="team-title">Специалисты студии</h2><p>Выберите мастера, чтобы посмотреть его услуги, цены и свободное время.</p></header>
+    <ul class="dg-team">
+      <li class="dg-member" data-master-id="467617"><img class="dg-member__photo" src="assets/specialists/467617.webp" width="120" height="120" alt="" loading="lazy" decoding="async"><h3>Дарья Гуцева</h3><p>Инструктор и руководитель</p><a class="s-btn dg-member__booking" aria-label="Записаться к специалисту Дарья Гуцева" href="https://dikidi.ru/ru/record/198161?st_m=1&amp;sm_m=467617">Записаться</a></li>
+      <li class="dg-member" data-master-id="776147"><img class="dg-member__photo" src="assets/specialists/776147.webp" width="120" height="120" alt="" loading="lazy" decoding="async"><h3>Аида</h3><p>Визажист-бровист</p><a class="s-btn dg-member__booking" aria-label="Записаться к специалисту Аида" href="https://dikidi.ru/ru/record/198161?st_m=1&amp;sm_m=776147">Записаться</a></li>
+      <li class="dg-member" data-master-id="1803731"><img class="dg-member__photo" src="assets/specialists/1803731.webp" width="120" height="120" alt="" loading="lazy" decoding="async"><h3>Екатерина Павлычева</h3><p>Ведущий топ-мастер</p><a class="s-btn dg-member__booking" aria-label="Записаться к специалисту Екатерина Павлычева" href="https://dikidi.ru/ru/record/198161?st_m=1&amp;sm_m=1803731">Записаться</a></li>
+      <li class="dg-member" data-master-id="2506699"><img class="dg-member__photo" src="assets/specialists/2506699.webp" width="120" height="120" alt="" loading="lazy" decoding="async"><h3>Анна Тарасова</h3><p>Топ-мастер</p><a class="s-btn dg-member__booking" aria-label="Записаться к специалисту Анна Тарасова" href="https://dikidi.ru/ru/record/198161?st_m=1&amp;sm_m=2506699">Записаться</a></li>
+      <li class="dg-member" data-master-id="2969472"><img class="dg-member__photo" src="assets/specialists/2969472.webp" width="120" height="120" alt="" loading="lazy" decoding="async"><h3>Екатерина Мартыненко</h3><p>Топ-мастер</p><a class="s-btn dg-member__booking" aria-label="Записаться к специалисту Екатерина Мартыненко" href="https://dikidi.ru/ru/record/198161?st_m=1&amp;sm_m=2969472">Записаться</a></li>
+      <li class="dg-member" data-master-id="3724357"><img class="dg-member__photo" src="assets/specialists/3724357.webp" width="120" height="120" alt="" loading="lazy" decoding="async"><h3>Аделина Сабирзянова</h3><p>Старший мастер</p><a class="s-btn dg-member__booking" aria-label="Записаться к специалисту Аделина Сабирзянова" href="https://dikidi.ru/ru/record/198161?st_m=1&amp;sm_m=3724357">Записаться</a></li>
+      <li class="dg-member" data-master-id="4040175"><img class="dg-member__photo" src="assets/specialists/4040175.webp" width="120" height="120" alt="" loading="lazy" decoding="async"><h3>Арина Усова</h3><p>Старший мастер</p><a class="s-btn dg-member__booking" aria-label="Записаться к специалисту Арина Усова" href="https://dikidi.ru/ru/record/198161?st_m=1&amp;sm_m=4040175">Записаться</a></li>
+      <li class="dg-member" data-master-id="4340250"><img class="dg-member__photo" src="assets/specialists/4340250.webp" width="120" height="120" alt="" loading="lazy" decoding="async"><h3>Евгения Юкина</h3><p>Топ-мастер</p><a class="s-btn dg-member__booking" aria-label="Записаться к специалисту Евгения Юкина" href="https://dikidi.ru/ru/record/198161?st_m=1&amp;sm_m=4340250">Записаться</a></li>
+      <li class="dg-member" data-master-id="4447995"><img class="dg-member__photo" src="assets/specialists/4447995.webp" width="120" height="120" alt="" loading="lazy" decoding="async"><h3>Альбина Ахтямова</h3><p>Топ-мастер</p><a class="s-btn dg-member__booking" aria-label="Записаться к специалисту Альбина Ахтямова" href="https://dikidi.ru/ru/record/198161?st_m=1&amp;sm_m=4447995">Записаться</a></li>
+      <li class="dg-member" data-master-id="4693247"><div class="dg-member__photo dg-member__initials" aria-hidden="true">ДБ</div><h3>Дарья Борисова</h3><p>Старший мастер</p><a class="s-btn dg-member__booking" aria-label="Записаться к специалисту Дарья Борисова" href="https://dikidi.ru/ru/record/198161?st_m=1&amp;sm_m=4693247">Записаться</a></li>
+    </ul>
+  </section>
 
   <section class="s-section" id="reviews">
     <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">4,8</span><span class="s-reviews__stars" style="--r: 4.8" aria-label="рейтинг 4,8 из 5"></span><span class="s-reviews__count">38 отзывов</span><a class="s-reviews__all" href="https://yandex.com/maps/org/studiya_daryi_gutsevoy/171613792877/reviews/" target="_blank" rel="noopener">Читать все отзывы на Яндекс Картах</a></p></header>
